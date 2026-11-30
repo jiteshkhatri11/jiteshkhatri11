@@ -1,275 +1,157 @@
-<!--
-  JITESH'S MINECRAFT DEVELOPER WORLD
-  GitHub: jiteshkhatri11
--->
-
+ 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,50:228B22,100:101010&height=180&section=header&text=MINECRAFT%20WORLD&fontSize=45&fontColor=55FF55&animation=fadeIn&fontAlignY=40&desc=PLAYER%20ONE%3A%20JITESH%20KHATRI&descSize=18&descAlignY=65"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D0B,50:228B22,100:7CFC00&height=180&section=header&text=PLAYER%20ONE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Welcome%20to%20my%20Minecraft%20World&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&pause=1000&color=55FF55&center=true&vCenter=true&width=600&lines=Loading+Minecraft+Developer+World...;Steve+has+entered+the+server!;Welcome+to+my+coding+adventure!;Building+the+future+one+commit+at+a+time."/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2500&pause=900&color=55FF55&center=true&vCenter=true&width=650&lines=Loading+Minecraft+World...;Steve+joined+the+server!;Mining+bugs...+crafting+solutions!;Java+Backend+Developer;Open+Source+Contributor" />
 
-**[▶ START GAME](https://github.com/jiteshkhatri11) · [📖 PLAYER PROFILE](#player-profile) · [🏆 ACHIEVEMENTS](#achievements)**
+### 🎮 SURVIVAL MODE: ON
+
+*Crafting code, exploring repositories, and building something awesome.*
 
 </div>
 
 ---
 
-# 🌍 WORLD SELECTION
+## 🟩 WORLD SELECT
 
-<div align="center">
-
-<img width="200" src="https://minecraft.wiki/images/Steve.png" alt="Minecraft Steve"/>
-
-### WORLD 01 — JITESH'S DEVELOPMENT WORLD
-
-<kbd> SURVIVAL MODE </kbd> <kbd> JAVA EDITION </kbd>
-
-**PLAYER:** Jitesh Khatri
-
-**GAME MODE:** Software Development
-
-**DIFFICULTY:** Hard
-
-**WORLD TYPE:** Open Source
-
-</div>
-
-# 🧍 PLAYER PROFILE
-
-```text
-╔══════════════════════════════════════════╗
-║             PLAYER INVENTORY             ║
-╠══════════════════════════════════════════╣
-║                                          ║
-║  PLAYER NAME : Jitesh Khatri             ║
-║  CLASS       : Java Backend Developer    ║
-║  EDUCATION   : B.Tech Computer Science   ║
-║  LOCATION    : Himachal Pradesh, India   ║
-║  LEVEL       : Open Source Contributor   ║
-║  STATUS      : ONLINE                    ║
-║                                          ║
-╚══════════════════════════════════════════╝
-```
-
-### ❤️ PLAYER STATUS
-
-| Attribute | Status |
-|---|---|
-| ❤️ Health | Learning every day |
-| ⚡ Energy | Always building |
-| 🧠 Intelligence | Problem solving |
-| 💎 XP | Open-source contributions |
-| 🛠️ Special skill | Java Backend Development |
-
-### PLAYER DESCRIPTION
-
-Hey! I'm Jitesh, a B.Tech Computer Science student passionate about Java backend development and open source.
-
-- ⛏️ Building backend applications.
-- ☕ Exploring Java and Spring Boot.
-- 🏰 Contributing to real-world open-source projects.
-- 💎 Learning databases and backend architecture.
-- 🚀 Improving my software engineering skills.
-
----
-
-# 🎒 INVENTORY
-
-<div align="center">
-
-### HOTBAR — EQUIPPED ITEMS
-
-| Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 |
-|---|---|---|---|---|
-| ☕ Java | 🌱 Spring | 💎 MySQL | 🔨 Git | 🏹 GitHub |
-
-</div>
-
-### ⚔️ WEAPONS — PROGRAMMING LANGUAGES
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark"/>
-</p>
-
-### 🛡️ ARMOR — BACKEND TECHNOLOGIES
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=spring,maven&theme=dark"/>
-</p>
-
-### 💎 RARE RESOURCES — DATABASES
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark"/>
-</p>
-
-### 🔧 CRAFTING TABLE — DEVELOPER TOOLS
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea&theme=dark"/>
-</p>
-
----
-
-# 🗺️ EXPLORATION MAP
-
-<div align="center">
-
-### SELECT A WORLD TO EXPLORE
-
-</div>
-
-| 🌎 World | 🏰 Description | Status |
+| World | Status | Description |
 |---|---|---|
-| [cBioPortal](https://github.com/cBioPortal/cbioportal) | Java backend and ClickHouse contributions | Exploring |
-| [SpotBugs](https://github.com/spotbugs/spotbugs) | Java static analysis | Contributed |
-| [Checkstyle](https://github.com/checkstyle/checkstyle) | Java code quality | Contributed |
-| [JPF Core](https://github.com/javapathfinder/jpf-core) | Java testing and debugging | Exploring |
+| 🌍 Overworld | <img src="https://img.shields.io/badge/ONLINE-55FF55?style=flat-square" /> | B.Tech CSE Student |
+| ⛏️ Mineshaft | <img src="https://img.shields.io/badge/EXPLORING-yellow?style=flat-square" /> | Java Backend Development |
+| 🔥 Nether | <img src="https://img.shields.io/badge/ACTIVE-orange?style=flat-square" /> | Open Source Contributions |
+| 🌌 The End | <img src="https://img.shields.io/badge/UNLOCKING-purple?style=flat-square" /> | Learning System Design |
 
----
+## 🧍 PLAYER PROFILE
 
-# 📜 QUEST BOOK
+<div align="center">
 
-<details>
-<summary>📗 MAIN QUEST — MASTER JAVA</summary>
+| Player Details | Information |
+|---|---|
+| Username | `jiteshkhatri11` |
+| Class | Java Backend Developer |
+| Level | B.Tech CSE Student |
+| Location | Himachal Pradesh, India |
+| Current Mission | Build, Learn, Contribute |
+| Main Weapon | Java ☕ |
+| Favourite Activity | Fixing Bugs 🐛 |
 
-- [x] Learn Java fundamentals
-- [x] Start working with Git and GitHub
-- [ ] Master advanced Java
+</div>
+
+## 🎒 INVENTORY
+
+<div align="center">
+
+| Item | Item | Item | Item |
+|---|---|---|---|
+| ☕ Java | 🍃 Spring Boot | 🐬 MySQL | 🧱 ClickHouse |
+| 🐍 Python | 🌐 JavaScript | 🔧 Git | 📦 Maven |
+| 🧪 Testing | 🔌 REST APIs | 🐙 GitHub | ⚙️ Backend |
+
+</div>
+
+## ⚒️ CRAFTING TABLE — SKILLS
+
+**Main tools**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+## 🗺️ EXPLORATION MAP — OPEN SOURCE
+
+<div align="center">
+
+| Repository | Contribution Area |
+|---|---|
+| [cBioPortal](https://github.com/cBioPortal/cbioportal) | Java Backend & ClickHouse |
+| [SpotBugs](https://github.com/spotbugs/spotbugs) | Java Static Analysis |
+| [Checkstyle](https://github.com/checkstyle/checkstyle) | Java Code Quality |
+| [JPF Core](https://github.com/javapathfinder/jpf-core) | Java Testing & Core |
+
+</div>
+
+## 📜 QUEST BOOK
+
+- [x] Start learning Java
+- [x] Explore open-source repositories
+- [x] Create and submit pull requests
+- [x] Work with backend codebases
 - [ ] Master Spring Boot
-- [ ] Build production-ready backend applications
+- [ ] Improve system design skills
+- [ ] Build bigger backend projects
+- [ ] Become a stronger open-source contributor
 
-</details>
-
-<details>
-<summary>📘 SIDE QUEST — OPEN SOURCE</summary>
-
-- [x] Make open-source contributions
-- [x] Explore large codebases
-- [x] Work on bug fixes
-- [ ] Improve testing skills
-- [ ] Contribute to more organizations
-
-</details>
-
-<details>
-<summary>📕 SIDE QUEST — DATABASE ENGINEERING</summary>
-
-- [x] Learn MySQL
-- [ ] Master SQL optimization
-- [ ] Explore ClickHouse
-- [ ] Understand database architecture
-
-</details>
-
-<details>
-<summary>📙 FUTURE QUEST — SOFTWARE ENGINEERING</summary>
-
-- [ ] Master system design
-- [ ] Learn Docker and CI/CD
-- [ ] Build scalable backend systems
-- [ ] Become a better engineer
-
-</details>
-
----
-
-# 📊 PLAYER STATISTICS
+## 📊 PLAYER STATS
 
 <div align="center">
 
-### EXPERIENCE POINTS
+<img src="https://github-readme-stats.vercel.app/api?username=jiteshkhatri11&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=55FF55&icon_color=55FF55" height="165"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jiteshkhatri11&show_icons=true&theme=merko&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiteshkhatri11&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=55FF55" height="165"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiteshkhatri11&layout=compact&theme=merko&hide_border=true"/>
-
-<br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=jiteshkhatri11&theme=merko&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=jiteshkhatri11&theme=chartreuse-dark&hide_border=true&background=0D1117" width="70%"/>
 
 </div>
 
-## 🌳 WORLD EXPLORATION MAP
+## 🏆 ACHIEVEMENTS UNLOCKED
 
-<div align="center">
-
-![Contribution Graph](https://ghchart.rshah.org/55ff55/jiteshkhatri11)
-
-</div>
-
----
-
-# 🏆 ACHIEVEMENTS
-
-<div align="center">
-
-| Achievement | Reward |
+| Achievement | Status |
 |---|---|
 | 🦈 Pull Shark | x2 |
 | ⚡ Quickdraw | Unlocked |
 | 🤝 Pair Extraordinaire | Unlocked |
+| 🌱 Open Source Explorer | Unlocked |
 
-[VIEW ALL ACHIEVEMENTS](https://github.com/jiteshkhatri11?tab=achievements)
+## 💚 XP BAR — KEEP GRINDING
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:006400,50:32CD32,100:7CFC00&height=18&section=header&text=LEVEL%20UP%20EVERY%20DAY&fontColor=FFFFFF&fontSize=10" width="75%"/>
+
+**Every bug fixed = +10 XP | Every PR merged = +100 XP | Every project = New Level**
+
+</div>
+
+## 💣 BOSS BATTLE
+
+<div align="center">
+
+### 🧟 BUGS & COMPLEX CODE
+
+**Boss:** `The Infinite Loop`
+
+**Weapon:** Java + Debugging + Persistence
+
+**Mission:** Turn difficult problems into clean solutions.
+
+`[ FIGHT ]` ⚔️
+
+</div>
+
+## 🌐 MULTIPLAYER — CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/jiteshkhatri11">
+<img src="https://img.shields.io/badge/GitHub-Play%20Together-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-# 🧱 PLAYER'S BUILDS
-
 <div align="center">
 
-### THINGS BUILT AND CONTRIBUTED TO
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2800&pause=1000&color=55FF55&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+world!;Keep+Crafting.+Keep+Building.;See+you+in+the+next+update!" />
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7CFC00,50:228B22,100:0B3D0B&height=110&section=footer"/>
 
-- 🔬 [cBioPortal](https://github.com/cBioPortal/cbioportal)
-- 🐞 [SpotBugs](https://github.com/spotbugs/spotbugs)
-- ☕ [Checkstyle](https://github.com/checkstyle/checkstyle)
-- ⚙️ [JPF Core](https://github.com/javapathfinder/jpf-core)
-
-[EXPLORE ALL MY REPOSITORIES →](https://github.com/jiteshkhatri11?tab=repositories)
-
----
-
-# 🧟 BOSS BATTLE
-
-<div align="center">
-
-<img width="200" src="https://media.tenor.com/2uyENRmiUt0AAAAC/minecraft-creeper.gif" alt="Creeper boss"/>
-
-## CREEPER — BUGS IN PRODUCTION
-
-<kbd> BOSS LEVEL: HARD </kbd>
-
-**BOSS ABILITY:** Unexpected bugs
-
-**PLAYER WEAPON:** Java + Debugging
-
-**SPECIAL ATTACK:** Unit Testing
-
-### 💥 BOOM! BUG FIXED.
-
-</div>
-
----
-
-# 🌅 END OF THE WORLD?
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,50:228B22,100:101010&height=130&section=footer"/>
-
-### ⛏️ THE ADVENTURE NEVER ENDS
-
-**EAT • SLEEP • CODE • MINE • REPEAT**
-
-*"Don't just play the game. Build the world."*
-
-[![GitHub](https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-55FF55?style=for-the-badge&logo=github&logoColor=black)](https://github.com/jiteshkhatri11)
-
-**THANKS FOR VISITING MY WORLD!**
+**🎮 GAME SAVED — SEE YOU NEXT TIME!**
 
 </div>
