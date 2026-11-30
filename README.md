@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jiteshkhatri11&style=for-the-badge&color=4caf3d&label=PLAYERS+VISITED" />
+  <img src="assets/visitors.svg" alt="Players visited" height="44" />
+  <img src="https://komarev.com/ghpvc/?username=jiteshkhatri11&style=for-the-badge&color=4caf3d&label=TOTAL" alt="Visitor count" height="28" />
 </p>
 
 <p align="center"><img src="assets/player.svg" alt="Player info" width="100%" /></p>
@@ -37,7 +38,7 @@
   <a href="https://github.com/javapathfinder/jpf-core"><img src="assets/world-jpf.svg" alt="JPF Core" width="49%" /></a>
 </p>
 
-<p align="center"><img src="assets/quests.svg" alt="Quest book" width="100%" /></p>
+<p align="center"><img src="assets/quests-done.svg" alt="Quest book" width="100%" /></p>
 
 <p align="center"><img src="assets/h-achievements.svg" alt="Achievements unlocked" width="100%" /></p>
 
