@@ -39,9 +39,7 @@
 
 <p align="center"><img src="assets/h-achievements.svg" alt="Achievements unlocked" width="100%" /></p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jiteshkhatri11&theme=onedark&no-frame=true&row=1&column=6" />
-</p>
+<p align="center"><img src="assets/achievements.svg" alt="Achievements unlocked" width="100%" /></p>
 
 <p align="center"><img src="assets/h-stats.svg" alt="Player statistics" width="100%" /></p>
 
