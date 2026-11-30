@@ -12,10 +12,7 @@
   <a href="https://www.linkedin.com/in/jitesh-khatri-a05a4b314"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="31%" /></a>
 </p>
 
-<p align="center">
-  <img src="assets/visitors.svg" alt="Players visited" height="44" />
-  <img src="https://komarev.com/ghpvc/?username=jiteshkhatri11&style=for-the-badge&color=4caf3d&label=TOTAL" alt="Visitor count" height="28" />
-</p>
+<p align="center"><img src="assets/visitors2.svg" alt="Players visited total 311" width="380" /></p>
 
 <p align="center"><img src="assets/player.svg" alt="Player info" width="100%" /></p>
 
