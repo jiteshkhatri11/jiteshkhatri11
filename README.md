@@ -7,9 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiteshkhatri11?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-2ea44f?style=for-the-badge&logo=github" /></a>
-  <a href="mailto:jiteshkhatri990@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/jitesh-khatri-a05a4b314"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/jiteshkhatri11?tab=repositories"><img src="assets/btn-github.svg" alt="GitHub" width="31%" /></a>
+  <a href="mailto:jiteshkhatri990@gmail.com"><img src="assets/btn-email.svg" alt="Email" width="31%" /></a>
+  <a href="https://www.linkedin.com/in/jitesh-khatri-a05a4b314"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="31%" /></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=jiteshkhatri11&style=for-the-badge&color=4caf3d&label=PLAYERS+VISITED" />
 </p>
 
